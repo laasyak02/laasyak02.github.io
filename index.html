@@ -224,7 +224,10 @@ a.tag::after{content:" ↗";font-size:.72em;opacity:.55}
 .xp-meta .org{color:var(--muted);font-size:.9rem;margin-top:2px}
 .xp-meta .time{font-family:var(--mono);font-size:.74rem;color:var(--orange);margin-top:5px}
 .xp-body{color:var(--muted);font-size:.93rem;margin:0}
-.xp.xp-cont{border-top:none;padding-top:0}
+.xp-roles{display:flex;flex-direction:column;gap:8px;margin-top:12px;padding-left:10px;border-left:2px solid var(--line)}
+.xp-roles .r{display:block;color:var(--fg);font-size:.82rem}
+.xp-roles .d{display:block;font-family:var(--mono);font-size:.68rem;color:var(--muted);margin-top:1px}
+.xp-body2{margin-top:12px}
 
 /* merged timeline - experience left, education right, aligned by period */
 .tl{position:relative;margin-top:6px}
@@ -485,10 +488,9 @@ a.tag::after{content:" ↗";font-size:.72em;opacity:.55}
       </g>
     </svg>
     <div class="timeline-list">
-      <div class="xp"><div class="xp-meta"><div class="role">Research Engineer</div><div class="org">ACP Lab, WPI</div><div class="time">Sep - Dec 2026</div></div>
-        <p class="xp-body">Took my thesis safety filter from simulation to hardware. Implemented it on a 10D near-hover quadrotor model, validated it in flight tests on a Crazyflie 2.x with Vicon and a containerized ROS2 pipeline, and benchmarked it across obstacle densities on the Turing HPC cluster, where the smoother formulation raised the success rate from 72% to 90% and cut oscillations by half. Working toward a publication.</p></div>
-      <div class="xp xp-cont"><div class="xp-meta"><div class="role">Graduate Researcher</div><div class="org">ACP Lab, WPI</div><div class="time">Dec 2024 - May 2026</div></div>
-        <p class="xp-body">Implemented DIAL-MPC, a sampling-based MPC for legged robots, in C++ and integrated it with the Galileo trajectory optimizer. For my M.S. thesis, built a reachability-based safety filter on top of an MPC controller to keep a quadrotor safe around obstacles, and found and fixed an oscillation problem in how its safe sets were combined.</p></div>
+      <div class="xp"><div class="xp-meta"><div class="role">Graduate Researcher → Research Engineer</div><div class="org">ACP Lab, WPI</div><div class="time">Dec 2024 - Dec 2026</div><div class="xp-roles"><div><span class="r">Graduate Researcher</span><span class="d">Dec 2024 - May 2026</span></div><div><span class="r">Research Engineer</span><span class="d">Sep - Dec 2026</span></div></div></div>
+        <div><p class="xp-body">Implemented DIAL-MPC, a sampling-based MPC for legged robots, in C++ and integrated it with the Galileo trajectory optimizer. For my M.S. thesis, built a reachability-based safety filter on top of an MPC controller to keep a quadrotor safe around obstacles, and found and fixed an oscillation problem in how its safe sets were combined.</p>
+        <p class="xp-body xp-body2">Took my thesis safety filter from simulation to hardware. Implemented it on a 10D near-hover quadrotor model, validated it in flight tests on a Crazyflie 2.x with Vicon and a containerized ROS2 pipeline, and benchmarked it across obstacle densities on the Turing HPC cluster, where the smoother formulation raised the success rate from 72% to 90% and cut oscillations by half. Working toward a publication.</p></div></div>
       <div class="xp"><div class="xp-meta"><div class="role">Grader - Robot Control</div><div class="org">WPI</div><div class="time">Aug - Dec 2025</div></div>
         <p class="xp-body">Evaluated graduate controller designs and stability analysis, and built a reference MPC controller in simulation that was adapted into a course assignment.</p></div>
       <div class="xp"><div class="xp-meta"><div class="role">Robotics Intern</div><div class="org">CMTI</div><div class="time">Jan - Jun 2024</div></div>
