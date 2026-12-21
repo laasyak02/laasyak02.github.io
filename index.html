@@ -162,7 +162,9 @@ section{padding-block:52px;border-top:1px solid var(--line);position:relative}
    right: distance from right edge (increase to move it left)
    top: distance from top (increase to move it down)
    width: its size · opacity: how faint it is (0-1) */
-.go1{position:absolute;right:0;top:445px;width:min(280px,40vw);z-index:0;opacity:.40;pointer-events:none}
+.go1{position:absolute;right:0;bottom:-20px;width:min(220px,30vw);z-index:0;opacity:.40;pointer-events:none}
+.exp-wrap{padding-bottom:130px}
+@media(max-width:760px){.exp-wrap{padding-bottom:0}}
 .go1 .float{animation:floaty 5s ease-in-out infinite}
 @keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
 @media(prefers-reduced-motion:reduce){.go1 .float{animation:none}}
@@ -492,11 +494,11 @@ a.tag::after{content:" ↗";font-size:.72em;opacity:.55}
         <div><p class="xp-body">Implemented DIAL-MPC, a sampling-based MPC for legged robots, porting it from Python to C++ with Eigen and testing it on a Unitree Go2 in MuJoCo. Then integrated it with Galileo, a C++ trajectory optimizer, so that DIAL-MPC's solution warm-starts Galileo's QP solver.</p>
         <p class="xp-body xp-body2">Built a safety-critical control framework for quadrotors as part of my M.S. thesis: a safety filter using HJ reachability on top of a nominal MPC controller that keeps the quadrotor safe around obstacles. Found and fixed an oscillation problem in how its safe sets were combined. As a Research Engineer, took it from simulation to hardware: implemented it on a 10D near-hover quadrotor model, validated it in flight tests on a Crazyflie 2.x with Vicon and a containerized ROS2 pipeline, and benchmarked it on the Turing HPC cluster, raising the success rate from 72% to 90%. Working toward publication.</p></div></div>
       <div class="xp"><div class="xp-meta"><div class="role">Grader - Robot Control</div><div class="org">WPI</div><div class="time">Aug - Dec 2025</div></div>
-        <p class="xp-body">Evaluated graduate controller designs and stability analysis, and built a reference MPC controller in simulation that was adapted into a course assignment.</p></div>
+        <p class="xp-body">Evaluated graduate controller designs and stability analyses for WPI's Robot Control course. Set up the Crazyflie 2.x hardware experiment environment that students used to test and tune their PD controllers, and helped them troubleshoot their flights. Also built and tuned a reference MPC controller for a quadrotor in PyBullet with acados, which was adapted into a course assignment.</p></div>
       <div class="xp"><div class="xp-meta"><div class="role">Robotics Intern</div><div class="org">CMTI</div><div class="time">Jan - Jun 2024</div></div>
-        <p class="xp-body">Controlled a real UR3 manipulator via ROS and MoveIt, and built a glue-dispensing cobot application using Intel RealSense depth data for 3D contour tracking.</p></div>
+        <p class="xp-body">Set up a ROS 2 pipeline for a UR3 manipulator, simulating it in Gazebo, planning motions with MoveIt 2 in C++, and running them on the real robot. Built a glue-dispensing cobot application in Python with RoboDK: an Intel RealSense D435 finds the object's contour from color and depth images using OpenCV, and the arm traces it while switching the dispenser on and off to dispense glue along the edges.</p></div>
       <div class="xp"><div class="xp-meta"><div class="role">Research Intern</div><div class="org">CSIR-NAL</div><div class="time">Jun - Jul 2023</div></div>
-        <p class="xp-body">Built an ambulance-siren detection module in Python with audio and image processing, integrated with an Arduino traffic-light system.</p></div>
+        <p class="xp-body">Built an ambulance-siren detection module in Python that tells wail and yelp sirens apart from horn sounds using mel spectrograms and classical image processing, with a processing time under 4 s. Integrated it with an Arduino-based traffic signal that turns green when a siren is detected, then resumes its normal cycle.</p></div>
     </div>
     <div class="tl" hidden>
       <!-- Chronological, newest at top. Experience LEFT, Education RIGHT.
